@@ -1,6 +1,6 @@
 # Sistem Manajemen & Penjadwalan Sesi Latihan / Scrim Tim Esports
 
-**Nama:** [Isi nama lengkap] — **Kelas:** [Isi kelas]
+**Nama:** Muhammad Attar Purnama — **Kelas:** 1B MKB
 
 ## Deskripsi Masalah
 Pelatih/manajer tim esports kesulitan mengatur jadwal sesi latihan/scrim:
