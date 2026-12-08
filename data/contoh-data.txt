@@ -1,0 +1,8 @@
+# Data contoh sesi scrim tim esports
+# Format: NamaTim | Game | Hari(1=Senin..7=Minggu) | Waktu(jj.mm) | Durasi(menit)
+Void Reapers | Valorant | 1 | 19.00 | 120
+Neon Wolves | Valorant | 1 | 21.00 | 90
+Cobalt Five | MLBB | 2 | 18.00 | 150
+Void Reapers | MLBB | 3 | 19.00 | 120
+Neon Wolves | PUBG Mobile | 4 | 20.00 | 180
+Cobalt Five | Valorant | 5 | 18.00 | 90
