@@ -1,6 +1,8 @@
 # Sistem Manajemen & Penjadwalan Sesi Latihan / Scrim Tim Esports
 
-**Nama:** Muhammad Attar Purnama — **Kelas:** 1B MKB
+**Nama:** Muhammad Attar Purnama 
+**Nim:** 2603758
+**Kelas:** 1B MKB
 
 ## Deskripsi Masalah
 Pelatih/manajer tim esports kesulitan mengatur jadwal sesi latihan/scrim:
@@ -37,7 +39,7 @@ main.exe      # Windows
 - `data/contoh-data.txt` — contoh data sesi
 
 ## Video
-[Link video presentasi — diisi nanti]
+[Link video Presentasi : https://youtu.be/f4cKquoLjgo]
 
 ## Keterbatasan & Sumber
 - Tidak ada library eksternal; hanya `stdio.h`, `string.h`, `stdlib.h`, `ctype.h`.
